@@ -1,0 +1,12 @@
+/*
+Theme Name: Al-Huda Static Theme
+Theme URI: https://alhudaislamicquranacademy.com/
+Author: Al-Huda Development
+Description: Classic WordPress theme converted from the static HTML version of the Al-Huda Islamic Center website.
+Version: 1.0.0
+Requires at least: 6.2
+Requires PHP: 7.4
+Text Domain: alhuda-static
+*/
+
+/* Main design styles are enqueued from assets/css/style.css. */
