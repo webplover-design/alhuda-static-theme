@@ -20,7 +20,7 @@ get_header();
     <div class="container hero-conversion-grid">
       <div class="hero-copy animate-fade-up">
         <p class="eyebrow">Live Online Quran Classes for Families Worldwide</p>
-        <h1>Learn Quran Online with Patient One-on-One Teachers</h1>
+        <h1>Learn the Quran with Confidence and Care</h1>
         <p class="hero-subtitle">Al-Huda Online Quran Academy helps children, adults, and beginners learn Quran reading, Tajweed, Noorani Qaida, and Hifz through live private classes from home.</p>
         <div class="hero-actions"><button class="btn btn-primary" data-open-modal>Book Free Trial</button><a class="btn btn-secondary" data-whatsapp>WhatsApp Now</a></div>
       </div>
